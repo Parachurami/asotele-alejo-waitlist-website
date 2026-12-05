@@ -19,7 +19,8 @@ npm run dev                  # http://localhost:3000
 
 | Variable | Purpose |
 | --- | --- |
-| `NEXT_PUBLIC_API_BASE_URL` | Backend base URL. Defaults to `https://events.juniordev.net`. |
+| `NEXT_PUBLIC_API_BASE_URL` | Backend for registrations. Defaults to `http://localhost:8000`. |
+| `NEXT_PUBLIC_QR_BASE_URL` | Backend for QR code downloads. Defaults to `https://events.juniordev.net`. |
 | `NEXT_PUBLIC_TRAILER_YOUTUBE_ID` | YouTube video ID for the background trailer. |
 | `NEXT_PUBLIC_TRAILER_SRC` | Or a direct `.mp4` URL (e.g. put `trailer.mp4` in `public/` and use `/trailer.mp4`). |
 | `NEXT_PUBLIC_SITE_URL` | Public URL of this site, used for social preview images. |

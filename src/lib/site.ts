@@ -17,9 +17,13 @@ export const site = {
     venueName: "Youth Church Auditorium",
     venueAddress:
       "George Avenue by NDDC Road, Off Egbelu-Ogbogoro Road, Rumuolumeni, Port Harcourt",
+    mapsUrl: "https://maps.app.goo.gl/c8vVBUhhaVjCwyx46",
   },
 
-  apiBaseUrl: (process.env.NEXT_PUBLIC_API_BASE_URL || "https://events.juniordev.net").replace(/\/$/, ""),
+  // Registration requests (POST /api/v1/users)
+  apiBaseUrl: (process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000").replace(/\/$/, ""),
+  // QR code downloads (GET /api/v1/qr/{id}.png)
+  qrBaseUrl: (process.env.NEXT_PUBLIC_QR_BASE_URL || "https://events.juniordev.net").replace(/\/$/, ""),
 
   trailer: {
     youtubeId: process.env.NEXT_PUBLIC_TRAILER_YOUTUBE_ID || "",

@@ -1,11 +1,7 @@
 import { site } from "@/lib/site";
 
-const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-  `${site.screening.venueName}, ${site.screening.venueAddress}`,
-)}`;
-
 export default function EventDetails() {
-  const { dayLabel, timeLabel, venueName, venueAddress } = site.screening;
+  const { dayLabel, timeLabel, venueName, venueAddress, mapsUrl } = site.screening;
 
   return (
     <div className="flex max-w-2xl flex-col items-center gap-2 text-center">

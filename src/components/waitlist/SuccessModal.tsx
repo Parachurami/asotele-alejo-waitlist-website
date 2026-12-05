@@ -29,7 +29,7 @@ export default function SuccessModal({ guest, onClose }: Props) {
 
   function handleDownload() {
     // Served by the Go API with Content-Disposition: attachment, so it saves instead of opening.
-    downloadFile(`${site.apiBaseUrl}/api/v1/qr/${guest.ID}.png`);
+    downloadFile(`${site.qrBaseUrl}/api/v1/qr/${guest.ID}.png`);
   }
 
   return (
